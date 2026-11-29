@@ -90,7 +90,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/flathub-infra/flatpak.git",
-                    "commit": "cd6eb7f2040faea8f052c59a14750452c8f6e641"
+                    "commit": "a86674f9701c10ab78efedc06474bc4799391758"
                 }
             ]
         },
