@@ -258,7 +258,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/flathub/flatpak-builder-lint",
-                    "commit": "4c64ee4eedfec42e202a210bf7796bea6ef107b8",
+                    "commit": "424a0d6f5e6c7b4b42e24bb40f6e01a21c9f01f8",
                     "disable-shallow-clone": true
                 }
             ]
