@@ -139,7 +139,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/flatpak/flat-manager",
-                    "commit": "af4bcbd28cc8c5f9c74eb271b1112fd9c5ce6099"
+                    "commit": "cf2c9bdcfec59cf67de9434778d721fe2a9d2def"
                 },
                 "flat-manager-client-rust-deps.json",
                 {
